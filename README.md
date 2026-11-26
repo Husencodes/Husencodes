@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Husen!
 
-### 💻 Aspiring AI Engineer | Python Developer | Web Development Enthusiast
+## 💻 Aspiring AI Engineer | Python Developer | Web Development Enthusiast
 
-I'm a BCA student passionate about technology, programming, and building real-world applications. I'm continuously developing my skills in **Python, Data Science, Web Development, and Artificial Intelligence**, with a long-term vision of becoming an **AI Engineer**.
+### I'm a BCA student passionate about technology, programming, and building real-world applications. I'm continuously developing my skills in **Python, Data ###Science, Web Development, and Artificial Intelligence**, with a long-term vision of becoming an **AI Engineer**.
 
 ## 🚀 My Goal
 
-To become a skilled AI Engineer by mastering Python, Data Structures & Algorithms, Machine Learning, Deep Learning, and Generative AI — and building intelligent solutions that solve real-world problems.
+### To become a skilled AI Engineer by mastering Python, Data Structures & Algorithms, Machine Learning, Deep Learning, and Generative AI — and building intelligent solutions that solve real-world problems.
 
 ## 📚 Currently Learning
 
